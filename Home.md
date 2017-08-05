@@ -1,3 +1,3 @@
-Welcome to the test-checklist wiki!
+# Welcome to the test-checklist wiki!
 
--[ ] An item
+- [ ] An item
